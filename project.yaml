@@ -1,0 +1,31 @@
+project:
+  name: hitbox
+  type: diy-leverless-controller
+  selected_route: flatbox-rev5-gp2040-ce
+
+hardware:
+  upstream:
+    name: jfedor2/flatbox
+    local_path: external/flatbox
+    commit: afed5d4e3e4645bebb0ac3e7b8891fd3f8ea8fd8
+  revision: hardware-rev5
+  pcb_gerber: external/flatbox/hardware-rev5/pcb/Flatbox-rev5-gerber.zip
+  case_stl_dir: external/flatbox/hardware-rev5/3d-printed-case
+  buttoncaps_dir: external/flatbox/3d-printed-buttoncaps
+
+firmware:
+  upstream: OpenStickCommunity/GP2040-CE
+  release_asset_pattern: GP2040-CE_*_FlatboxRev5.uf2
+  download_script: scripts/download-gp2040ce.ps1
+  ignored_output_dir: firmware/downloads
+
+dependencies:
+  submodules:
+    - path: external/flatbox
+      url: https://github.com/jfedor2/flatbox
+      reason: Direct source for PCB Gerber, case STL, and buttoncaps.
+  release_artifacts:
+    - name: GP2040-CE FlatboxRev5 UF2
+      url: https://github.com/OpenStickCommunity/GP2040-CE/releases
+      reason: Firmware is consumed as a release artifact, not as source code.
+

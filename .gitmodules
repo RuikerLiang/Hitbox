@@ -1,0 +1,3 @@
+[submodule "external/flatbox"]
+	path = external/flatbox
+	url = https://github.com/jfedor2/flatbox

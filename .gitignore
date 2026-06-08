@@ -1,0 +1,10 @@
+Thumbs.db
+.DS_Store
+
+# Downloaded release artifacts are reproducible from scripts/download-gp2040ce.ps1.
+firmware/downloads/
+
+# Local notes from PCB vendors, slicers, and assembly runs.
+manufacturing/
+*.log
+

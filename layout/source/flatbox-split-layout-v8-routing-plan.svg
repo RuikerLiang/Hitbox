@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 3px; fill: #172033; }
+    .small { font-size: 2.2px; }
+    .tiny { font-size: 1.9px; }
+    .board { fill: #fbfdff; stroke: #0f172a; stroke-width: 0.35; }
+    .seam { stroke: #dc2626; stroke-width: 0.35; stroke-dasharray: 2 1; }
+    .tick { stroke: #94a3b8; stroke-width: 0.12; }
+    .axisText { font-size: 1.8px; fill: #64748b; }
+    .cap { fill: #60a5fa; fill-opacity: 0.07; stroke: #2563eb; stroke-width: 0.22; }
+    .body { fill: none; stroke: #16a34a; stroke-width: 0.32; }
+    .pads { fill: none; stroke: #7c3aed; stroke-width: 0.25; stroke-dasharray: 1 0.7; }
+    .center { fill: #1d4ed8; }
+    .conn { fill: #fde68a; fill-opacity: 0.55; stroke: #a16207; stroke-width: 0.3; }
+    .back { fill: #fecaca; fill-opacity: 0.55; stroke: #991b1b; stroke-width: 0.3; stroke-dasharray: 1.5 0.8; }
+    .module { fill: #bbf7d0; fill-opacity: 0.65; stroke: #166534; stroke-width: 0.3; }
+    .window { fill: #111827; fill-opacity: 0.75; stroke: #111827; stroke-width: 0.2; }
+    .curve { fill: none; stroke: #0ea5e9; stroke-width: 0.25; stroke-dasharray: 1 1; }
+    .dim { stroke: #64748b; stroke-width: 0.2; marker-start: url(#arrow); marker-end: url(#arrow); }
+    .routeTop { fill: none; stroke: #2563eb; stroke-width: 0.5; stroke-dasharray: 2 1; stroke-linecap: round; stroke-linejoin: round; }
+    .routeBottom { fill: none; stroke: #9333ea; stroke-width: 0.5; stroke-dasharray: 2 1; stroke-linecap: round; stroke-linejoin: round; }
+    .routePower { fill: none; stroke: #16a34a; stroke-width: 0.55; stroke-dasharray: 2 1; stroke-linecap: round; stroke-linejoin: round; }
+    .routeLocal { fill: none; stroke: #f97316; stroke-width: 0.45; stroke-dasharray: 1.4 1; stroke-linecap: round; stroke-linejoin: round; }
+    .routeLabel { font-size: 2px; fill: #111827; }
+    .pinText { font-size: 1.55px; fill: #111827; }
+    .pinBox { fill: #ffffff; fill-opacity: 0.88; stroke: #111827; stroke-width: 0.12; }
+    .via { fill: #ffffff; stroke: #111827; stroke-width: 0.22; }
+    .viaText { font-size: 1.5px; fill: #111827; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto">
+      <path d="M0,0 L4,2 L0,4 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="297" height="210" fill="white"/>
+  <text x="44" y="25">Flatbox split planar layout v8 - A4 landscape, 1:1 board scale, print at 100%</text>
+  <text x="44" y="30" class="small">Blue circle = 22.5mm keycap envelope. Green square = MX footprint body. Purple dashed = pad/hole envelope. Red dashed = back-side part.</text>
+  <text x="44" y="35" class="small" fill="#166534">v8: 12Pin FPC connectors moved upward to y=7.0. Button positions unchanged from v7.</text>
+  <g transform="translate(44 43)">
+    <rect class="board" x="0" y="0" width="100" height="100" rx="2"/>
+    <rect class="board" x="100" y="0" width="100" height="100" rx="2"/>
+    <line class="seam" x1="100" y1="-6" x2="100" y2="106"/>
+    <text x="2" y="-5">LEFT 100x100</text>
+    <text x="102" y="-5">RIGHT 100x100</text>
+    <text x="93" y="-5" fill="#dc2626">seam</text>
+    <line class="dim" x1="0" y1="108" x2="200" y2="108"/>
+    <text x="86" y="114">200mm assembly width</text>
+    <line class="dim" x1="-8" y1="0" x2="-8" y2="100"/>
+    <text x="-18" y="53" transform="rotate(-90 -18 53)">100mm</text>
+
+    <g id="ticks">
+      <g>
+        <line class="tick" x1="0" y1="-2" x2="0" y2="100"/><text class="axisText" x="-1.5" y="-3.2">0</text>
+        <line class="tick" x1="10" y1="-1" x2="10" y2="100"/><text class="axisText" x="8.2" y="-3.2">10</text>
+        <line class="tick" x1="20" y1="-1" x2="20" y2="100"/><text class="axisText" x="18.2" y="-3.2">20</text>
+        <line class="tick" x1="30" y1="-1" x2="30" y2="100"/><text class="axisText" x="28.2" y="-3.2">30</text>
+        <line class="tick" x1="40" y1="-1" x2="40" y2="100"/><text class="axisText" x="38.2" y="-3.2">40</text>
+        <line class="tick" x1="50" y1="-1" x2="50" y2="100"/><text class="axisText" x="48.2" y="-3.2">50</text>
+        <line class="tick" x1="60" y1="-1" x2="60" y2="100"/><text class="axisText" x="58.2" y="-3.2">60</text>
+        <line class="tick" x1="70" y1="-1" x2="70" y2="100"/><text class="axisText" x="68.2" y="-3.2">70</text>
+        <line class="tick" x1="80" y1="-1" x2="80" y2="100"/><text class="axisText" x="78.2" y="-3.2">80</text>
+        <line class="tick" x1="90" y1="-1" x2="90" y2="100"/><text class="axisText" x="88.2" y="-3.2">90</text>
+        <line class="tick" x1="100" y1="-2" x2="100" y2="100"/><text class="axisText" x="96.2" y="-3.2">100/0</text>
+        <line class="tick" x1="110" y1="-1" x2="110" y2="100"/><text class="axisText" x="108.2" y="-3.2">10</text>
+        <line class="tick" x1="120" y1="-1" x2="120" y2="100"/><text class="axisText" x="118.2" y="-3.2">20</text>
+        <line class="tick" x1="130" y1="-1" x2="130" y2="100"/><text class="axisText" x="128.2" y="-3.2">30</text>
+        <line class="tick" x1="140" y1="-1" x2="140" y2="100"/><text class="axisText" x="138.2" y="-3.2">40</text>
+        <line class="tick" x1="150" y1="-1" x2="150" y2="100"/><text class="axisText" x="148.2" y="-3.2">50</text>
+        <line class="tick" x1="160" y1="-1" x2="160" y2="100"/><text class="axisText" x="158.2" y="-3.2">60</text>
+        <line class="tick" x1="170" y1="-1" x2="170" y2="100"/><text class="axisText" x="168.2" y="-3.2">70</text>
+        <line class="tick" x1="180" y1="-1" x2="180" y2="100"/><text class="axisText" x="178.2" y="-3.2">80</text>
+        <line class="tick" x1="190" y1="-1" x2="190" y2="100"/><text class="axisText" x="188.2" y="-3.2">90</text>
+        <line class="tick" x1="200" y1="-2" x2="200" y2="100"/><text class="axisText" x="196.2" y="-3.2">100</text>
+      </g>
+      <g>
+        <line class="tick" x1="-2" y1="0" x2="200" y2="0"/><text class="axisText" x="-5" y="0.8">0</text><text class="axisText" x="202" y="0.8">0</text>
+        <line class="tick" x1="-1" y1="10" x2="200" y2="10"/><text class="axisText" x="-7" y="10.8">10</text><text class="axisText" x="202" y="10.8">10</text>
+        <line class="tick" x1="-1" y1="20" x2="200" y2="20"/><text class="axisText" x="-7" y="20.8">20</text><text class="axisText" x="202" y="20.8">20</text>
+        <line class="tick" x1="-1" y1="30" x2="200" y2="30"/><text class="axisText" x="-7" y="30.8">30</text><text class="axisText" x="202" y="30.8">30</text>
+        <line class="tick" x1="-1" y1="40" x2="200" y2="40"/><text class="axisText" x="-7" y="40.8">40</text><text class="axisText" x="202" y="40.8">40</text>
+        <line class="tick" x1="-1" y1="50" x2="200" y2="50"/><text class="axisText" x="-7" y="50.8">50</text><text class="axisText" x="202" y="50.8">50</text>
+        <line class="tick" x1="-1" y1="60" x2="200" y2="60"/><text class="axisText" x="-7" y="60.8">60</text><text class="axisText" x="202" y="60.8">60</text>
+        <line class="tick" x1="-1" y1="70" x2="200" y2="70"/><text class="axisText" x="-7" y="70.8">70</text><text class="axisText" x="202" y="70.8">70</text>
+        <line class="tick" x1="-1" y1="80" x2="200" y2="80"/><text class="axisText" x="-7" y="80.8">80</text><text class="axisText" x="202" y="80.8">80</text>
+        <line class="tick" x1="-1" y1="90" x2="200" y2="90"/><text class="axisText" x="-7" y="90.8">90</text><text class="axisText" x="202" y="90.8">90</text>
+        <line class="tick" x1="-2" y1="100" x2="200" y2="100"/><text class="axisText" x="-9" y="100.8">100</text><text class="axisText" x="202" y="100.8">100</text>
+      </g>
+    </g>
+
+    <path class="curve" d="M17 43 C32 37, 48 37, 63 40.5 S78 46, 86 45"/>
+    <path class="curve" d="M117 20.7 C132 14, 151 14, 163 16 S184 19, 186 17.2"/>
+    <path class="curve" d="M117 44.7 C132 38, 151 38, 163 40 S184 43, 186 41.2"/>
+
+    <g id="routing-plan-overlay">
+      <text class="routeLabel" x="2" y="132">Routing plan only. Same-layer traces must not cross; crossings require bottom/top layer change with vias.</text>
+      <text class="routeLabel" x="2" y="137" fill="#2563eb">Blue = top-layer signal corridor.</text>
+      <text class="routeLabel" x="52" y="137" fill="#9333ea">Purple = bottom-layer signal corridor.</text>
+      <text class="routeLabel" x="108" y="137" fill="#16a34a">Green = power/OLED corridor.</text>
+      <text class="routeLabel" x="158" y="137" fill="#f97316">Orange = local right-key fanout.</text>
+
+      <g id="pin-map-left">
+        <rect class="pinBox" x="0" y="141" width="42" height="24"/>
+        <text class="pinText" x="1" y="144">J1 left FPC pin order</text>
+        <text class="pinText" x="1" y="147">1 GND  2 3V3  3 SCL  4 SDA</text>
+        <text class="pinText" x="1" y="150">5 UP   6 RIGHT 7 DOWN 8 LEFT</text>
+        <text class="pinText" x="1" y="153">9 AUX_LEFT 10 OPT_UP_L</text>
+        <text class="pinText" x="1" y="156">11 GND 12 GND</text>
+        <text class="pinText" x="1" y="159">13/14 shell: NC or GND consistently</text>
+        <text class="pinText" x="1" y="162">API now: left J1 13/14 are NC</text>
+      </g>
+
+      <g id="pin-map-right">
+        <rect class="pinBox" x="45" y="141" width="42" height="24"/>
+        <text class="pinText" x="46" y="144">FPC1 right FPC, 1:1 with J1</text>
+        <text class="pinText" x="46" y="147">1 GND  2 3V3  3 SCL  4 SDA</text>
+        <text class="pinText" x="46" y="150">5 UP   6 RIGHT 7 DOWN 8 LEFT</text>
+        <text class="pinText" x="46" y="153">9 AUX_LEFT 10 OPT_UP_L</text>
+        <text class="pinText" x="46" y="156">11 GND 12 GND</text>
+        <text class="pinText" x="46" y="159">13/14 shell: set NC or GND same as J1</text>
+        <text class="pinText" x="46" y="162">API now: right FPC1 13/14 are not NC</text>
+      </g>
+
+      <path class="routePower" d="M43 7 L64 7 L94 7"/>
+      <path class="routePower" d="M43 10 L64 10 L94 10"/>
+      <path class="routePower" d="M43 13 L64 13 L94 13"/>
+      <path class="routePower" d="M43 16 L55 16 L55 13"/>
+      <text class="routeLabel" x="45" y="5">OLED pins to J1 pins 1-4; run as parallel top-edge lanes</text>
+
+      <path class="routeTop" d="M63 16 L70 16 L70 18 L94 18"/>
+      <path class="routeTop" d="M86 45 L94 45 L94 22"/>
+      <text class="routeLabel" x="65" y="29">Top: UP and RIGHT enter J1 p5-p6 from the right side</text>
+
+      <path class="routeBottom" d="M92 30 L96 30 L96 88 L82 88"/>
+      <circle class="via" cx="92" cy="30" r="1"/>
+      <circle class="via" cx="82" cy="88" r="1"/>
+      <text class="viaText" x="84" y="31">via pair to J1 lower pins</text>
+      <text class="routeLabel" x="29" y="76">Bottom corridor: DOWN/LEFT/AUX/OPT use ordered parallel lanes to J1 p7-p10; do not cross inside corridor</text>
+
+      <path class="routePower" d="M102.6 7 L194 7 L194 78"/>
+      <path class="routePower" d="M102.6 10 L191 10 L191 78"/>
+      <path class="routeTop" d="M102.6 13 L188 13 L188 78"/>
+      <path class="routeTop" d="M102.6 16 L185 16 L185 78"/>
+      <text class="routeLabel" x="132" y="5">Right top edge: FPC1 p1-p4 to U1 19/20/21 and GND area</text>
+      <text class="pinText" x="160" y="76">U1 actual pins: 21=3V3, 20=GP29/SCL, 19=GP28/SDA</text>
+
+      <path class="routeBottom" d="M105 29 L121 29 L121 96 L174 96"/>
+      <circle class="via" cx="105" cy="29" r="1"/>
+      <circle class="via" cx="174" cy="96" r="1"/>
+      <text class="routeLabel" x="123" y="92">Bottom corridor: FPC1 p5-p10 to U1 as ordered lanes; no same-layer crossing</text>
+
+      <path class="routeLocal" d="M117 20.7 L134 20.7"/>
+      <path class="routeLocal" d="M140 17.2 L155 17.2"/>
+      <path class="routeLocal" d="M163 16 L176 16"/>
+      <path class="routeLocal" d="M186 17.2 L186 70"/>
+      <path class="routeLocal" d="M117 44.7 L134 44.7"/>
+      <path class="routeLocal" d="M140 41.2 L155 41.2"/>
+      <path class="routeLocal" d="M163 40 L176 40"/>
+      <path class="routeLocal" d="M186 41.2 L186 70"/>
+      <path class="routeLocal" d="M135 65 L175 70"/>
+      <path class="routeLocal" d="M114 86 L174 86"/>
+      <text class="routeLabel" x="125" y="55">Top: right-board keys fan out to U1 side lanes; do not cross same-layer lanes</text>
+
+      <g id="u1-pin-targets">
+        <rect class="pinBox" x="90" y="141" width="67" height="24"/>
+        <text class="pinText" x="91" y="144">U1 target pins from API symbol</text>
+        <text class="pinText" x="91" y="147">21 3V3, 22 GND, 23 5V unused for OLED</text>
+        <text class="pinText" x="91" y="150">20 GP29=OLED_SCL, 19 GP28=OLED_SDA</text>
+        <text class="pinText" x="91" y="153">18 GP27 UP, 17 GP26 RIGHT, 16 GP15 DOWN, 15 GP14 LEFT</text>
+        <text class="pinText" x="91" y="156">14 GP13 AUX_LEFT, 13 GP12 OPT_UP_L</text>
+        <text class="pinText" x="91" y="159">12..3 GP11..GP2 right-board SW7..SW16 ordered by row</text>
+        <text class="pinText" x="91" y="162">1 GP0 and 2 GP1 remain spare/reserved</text>
+      </g>
+    </g>
+
+    <g id="left">
+      <g transform="translate(24 14)"><rect class="module" x="-19" y="-6" width="38" height="12" rx="0.6"/><rect class="window" x="-11.192" y="-2.792" width="22.384" height="5.584" rx="0.3"/><rect class="pads" x="-1" y="-4.6" width="2" height="9.2"/><circle class="center" r="0.55"/><text class="tiny" x="-15" y="-8">OLED1 front 38x12</text></g>
+      <g transform="translate(63 16)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW4</text><text class="tiny" x="-2" y="12">UP</text></g>
+      <g transform="translate(17 43)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW6</text></g>
+      <g transform="translate(40 39.5)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW1</text><text class="tiny" x="-4.5" y="12">LEFT</text></g>
+      <g transform="translate(63 40.5)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW2</text><text class="tiny" x="-5" y="12">DOWN</text></g>
+      <g transform="translate(86 45)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW3</text><text class="tiny" x="-5" y="12">RIGHT</text></g>
+      <g transform="translate(86 86)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW5</text><text class="tiny" x="-8" y="12">OPT_UP_L</text></g>
+      <g transform="translate(10 65)"><rect class="conn" x="-5.75" y="-7.45" width="11.5" height="14.9" rx="0.6"/><rect class="pads" x="-2" y="-6.5" width="4" height="13"/><circle class="center" r="0.55"/><text x="-4.5" y="-9">CN1</text><text class="tiny" x="-4.5" y="10">5Pin</text></g>
+      <g transform="translate(97.4 7)"><rect class="back" x="-2.5" y="-4.25" width="5" height="8.5" rx="0.4"/><rect class="pads" x="-1.6" y="-4.35" width="3.2" height="8.7"/><circle class="center" r="0.55"/><text class="tiny" x="-13" y="7.5">J1 back</text></g>
+    </g>
+
+    <g id="right" transform="translate(100 0)">
+      <g transform="translate(2.6 7)"><rect class="back" x="-2.5" y="-4.25" width="5" height="8.5" rx="0.4"/><rect class="pads" x="-1.6" y="-4.35" width="3.2" height="8.7"/><circle class="center" r="0.55"/><text class="tiny" x="2.5" y="7.5">FPC1 back</text></g>
+      <g transform="translate(86 89)"><rect class="back" x="-12" y="-9" width="24" height="18" rx="0.7"/><circle class="center" r="0.55"/><text class="tiny" x="-7" y="-11">U1 back</text><text class="tiny" x="3" y="-13.5">USB right</text></g>
+      <g transform="translate(17 20.7)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW7</text><text class="tiny" x="-7" y="12">SQUARE</text></g>
+      <g transform="translate(40 17.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW8</text><text class="tiny" x="-8" y="12">TRIANGLE</text></g>
+      <g transform="translate(63 16)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW9</text><text class="tiny" x="-2" y="12">R1</text></g>
+      <g transform="translate(86 17.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW10</text><text class="tiny" x="-2" y="12">L1</text></g>
+      <g transform="translate(17 44.7)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW11</text><text class="tiny" x="-5" y="12">CROSS</text></g>
+      <g transform="translate(40 41.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW12</text><text class="tiny" x="-5.5" y="12">CIRCLE</text></g>
+      <g transform="translate(63 40)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW13</text><text class="tiny" x="-2" y="12">R2</text></g>
+      <g transform="translate(86 41.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW14</text><text class="tiny" x="-2" y="12">L2</text></g>
+      <g transform="translate(14 86)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW15</text><text class="tiny" x="-8" y="12">OPT_UP_R</text></g>
+      <g transform="translate(35 65)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW16</text><text class="tiny" x="-4" y="12">OPT_2</text></g>
+    </g>
+
+    <g transform="translate(0 121)">
+      <rect class="cap" x="0" y="0" width="8" height="5"/><text class="tiny" x="10" y="3.5">22.5mm keycap/front clearance</text>
+      <rect class="body" x="55" y="0" width="8" height="5"/><text class="tiny" x="65" y="3.5">15.6mm MX body/frame</text>
+      <rect class="pads" x="105" y="0" width="8" height="5"/><text class="tiny" x="115" y="3.5">16.4 x 12.8mm pad/hole envelope</text>
+      <rect class="back" x="165" y="0" width="8" height="5"/><text class="tiny" x="175" y="3.5">back-side component</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+* text=auto
+.gitattributes text eol=lf
+
+# Source and documentation text should stay stable across Windows/WSL.
+*.md text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.h text eol=lf
+*.svg text eol=lf
+*.kicad_mod text eol=lf
+
+# PCB manufacturing text files should not be rewritten unpredictably.
+*.GKO text eol=lf
+*.GBL text eol=lf
+*.GTL text eol=lf
+*.GBO text eol=lf
+*.GTO text eol=lf
+*.GBS text eol=lf
+*.GTS text eol=lf
+*.GBP text eol=lf
+*.GBA text eol=lf
+*.GTA text eol=lf
+*.GDL text eol=lf
+*.DRL text eol=lf
+
+# CAD, EDA projects, images, PDFs, and archives are treated as binary artifacts.
+*.FCStd binary
+*.step binary
+*.stp binary
+*.eprj2 binary
+*.dxf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.zip binary

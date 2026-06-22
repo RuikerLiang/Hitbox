@@ -1,0 +1,611 @@
+{
+  "units": "mm",
+  "case": {
+    "w": 222.0,
+    "h": 120.0,
+    "r": 6.0
+  },
+  "left_pcb": {
+    "x": 10.0,
+    "y": 10.0,
+    "w": 100.0,
+    "h": 100.0
+  },
+  "right_pcb": {
+    "x": 111.0,
+    "y": 10.0,
+    "w": 100.0,
+    "h": 100.0
+  },
+  "pcb_assembly": {
+    "x": 10.0,
+    "y": 10.0,
+    "w": 201.0,
+    "h": 100.0
+  },
+  "paper": {
+    "x": 8.5,
+    "y": 8.5,
+    "w": 205.0,
+    "h": 103.0,
+    "r": 4.0
+  },
+  "paper_margin_around_pcb": {
+    "x_left": 1.5,
+    "x_right": 2.5,
+    "y_top": 1.5,
+    "y_bottom": 1.5
+  },
+  "assumptions": {
+    "paper_position": "one continuous sheet above the two PCB boards, below the transparent top acrylic area in the current 222x120 acrylic draft",
+    "front_side_components_cut": true,
+    "back_side_components_cut": false,
+    "mx_switch_cutout": "17.0 x 17.0 mm square",
+    "screw_cutout_diameter": 4.4,
+    "button_label_mapping": {
+      "SW1": {
+        "gamepad": "D-LEFT",
+        "role": "LEFT"
+      },
+      "SW2": {
+        "gamepad": "D-DOWN",
+        "role": "DOWN"
+      },
+      "SW3": {
+        "gamepad": "D-RIGHT",
+        "role": "RIGHT"
+      },
+      "SW4": {
+        "gamepad": "D-UP",
+        "role": "UP"
+      },
+      "SW5": {
+        "gamepad": "UP2-L",
+        "role": "OPT_UP_L"
+      },
+      "SW6": {
+        "gamepad": "LS",
+        "role": "AUX_LEFT"
+      },
+      "SW7": {
+        "gamepad": "X",
+        "role": "SQUARE"
+      },
+      "SW8": {
+        "gamepad": "Y",
+        "role": "TRIANGLE"
+      },
+      "SW9": {
+        "gamepad": "RB",
+        "role": "R1"
+      },
+      "SW10": {
+        "gamepad": "LB",
+        "role": "L1"
+      },
+      "SW11": {
+        "gamepad": "A",
+        "role": "CROSS"
+      },
+      "SW12": {
+        "gamepad": "B",
+        "role": "CIRCLE"
+      },
+      "SW13": {
+        "gamepad": "RT",
+        "role": "R2"
+      },
+      "SW14": {
+        "gamepad": "LT",
+        "role": "L2"
+      },
+      "SW15": {
+        "gamepad": "UP2-R",
+        "role": "OPT_UP_R"
+      },
+      "SW16": {
+        "gamepad": "RS",
+        "role": "OPT_2"
+      }
+    }
+  },
+  "geometry": {
+    "cuts": [
+      {
+        "type": "circle",
+        "id": "case_screw_111_60",
+        "role": "case screw clearance",
+        "x": 111.0,
+        "y": 60.0,
+        "d": 4.4
+      },
+      {
+        "type": "rect",
+        "id": "SW4",
+        "role": "MX switch body clearance: UP",
+        "x": 64.5,
+        "y": 17.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW6",
+        "role": "MX switch body clearance: AUX_LEFT",
+        "x": 18.5,
+        "y": 44.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW1",
+        "role": "MX switch body clearance: LEFT",
+        "x": 41.5,
+        "y": 41.0,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW2",
+        "role": "MX switch body clearance: DOWN",
+        "x": 64.5,
+        "y": 42.0,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW3",
+        "role": "MX switch body clearance: RIGHT",
+        "x": 87.5,
+        "y": 46.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW5",
+        "role": "MX switch body clearance: OPT_UP_L",
+        "x": 87.5,
+        "y": 87.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "CN1",
+        "role": "5Pin joystick connector body clearance",
+        "x": 13.0,
+        "y": 66.25,
+        "w": 14.0,
+        "h": 17.5
+      },
+      {
+        "type": "rect",
+        "id": "OLED1",
+        "role": "OLED module body clearance; visible display window is smaller",
+        "x": 14.0,
+        "y": 17.0,
+        "w": 40.0,
+        "h": 14.0
+      },
+      {
+        "type": "rect",
+        "id": "SW7",
+        "role": "MX switch body clearance: SQUARE",
+        "x": 119.5,
+        "y": 22.2,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW8",
+        "role": "MX switch body clearance: TRIANGLE",
+        "x": 142.5,
+        "y": 18.7,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW9",
+        "role": "MX switch body clearance: R1",
+        "x": 165.5,
+        "y": 17.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW10",
+        "role": "MX switch body clearance: L1",
+        "x": 188.5,
+        "y": 18.7,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW11",
+        "role": "MX switch body clearance: CROSS",
+        "x": 119.5,
+        "y": 46.2,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW12",
+        "role": "MX switch body clearance: CIRCLE",
+        "x": 142.5,
+        "y": 42.7,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW13",
+        "role": "MX switch body clearance: R2",
+        "x": 165.5,
+        "y": 41.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW14",
+        "role": "MX switch body clearance: L2",
+        "x": 188.5,
+        "y": 42.7,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW15",
+        "role": "MX switch body clearance: OPT_UP_R",
+        "x": 116.5,
+        "y": 87.5,
+        "w": 17.0,
+        "h": 17.0
+      },
+      {
+        "type": "rect",
+        "id": "SW16",
+        "role": "MX switch body clearance: OPT_2",
+        "x": 137.5,
+        "y": 66.5,
+        "w": 17.0,
+        "h": 17.0
+      }
+    ],
+    "refs": [
+      {
+        "type": "rounded_rect",
+        "id": "left_pcb",
+        "x": 10.0,
+        "y": 10.0,
+        "w": 100.0,
+        "h": 100.0,
+        "r": 3.0
+      },
+      {
+        "type": "rounded_rect",
+        "id": "right_pcb",
+        "x": 111.0,
+        "y": 10.0,
+        "w": 100.0,
+        "h": 100.0,
+        "r": 3.0
+      },
+      {
+        "type": "circle",
+        "id": "SW4_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 73.0,
+        "y": 26.0,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW6_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 27.0,
+        "y": 53.0,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW1_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 50.0,
+        "y": 49.5,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW2_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 73.0,
+        "y": 50.5,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW3_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 96.0,
+        "y": 55.0,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW5_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 96.0,
+        "y": 96.0,
+        "d": 22.5
+      },
+      {
+        "type": "rect",
+        "id": "J1",
+        "role": "back-side component reference only: left_to_right_12pin",
+        "x": 104.9,
+        "y": 12.75,
+        "w": 5.0,
+        "h": 8.5
+      },
+      {
+        "type": "rect",
+        "id": "OLED1_visible_window",
+        "role": "OLED visible display window reference, not a cut",
+        "x": 22.0,
+        "y": 20.5,
+        "w": 24.0,
+        "h": 7.0
+      },
+      {
+        "type": "rect",
+        "id": "FPC1",
+        "role": "back-side component reference only: right_to_left_12pin",
+        "x": 111.1,
+        "y": 12.75,
+        "w": 5.0,
+        "h": 8.5
+      },
+      {
+        "type": "rect",
+        "id": "U1",
+        "role": "back-side component reference only: rp2040_zero",
+        "x": 185.0,
+        "y": 90.0,
+        "w": 24.0,
+        "h": 18.0
+      },
+      {
+        "type": "circle",
+        "id": "SW7_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 128.0,
+        "y": 30.7,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW8_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 151.0,
+        "y": 27.2,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW9_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 174.0,
+        "y": 26.0,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW10_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 197.0,
+        "y": 27.2,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW11_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 128.0,
+        "y": 54.7,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW12_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 151.0,
+        "y": 51.2,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW13_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 174.0,
+        "y": 50.0,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW14_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 197.0,
+        "y": 51.2,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW15_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 125.0,
+        "y": 96.0,
+        "d": 22.5
+      },
+      {
+        "type": "circle",
+        "id": "SW16_keycap",
+        "role": "22.5mm keycap envelope reference, not a cut",
+        "x": 146.0,
+        "y": 75.0,
+        "d": 22.5
+      }
+    ],
+    "labels": [
+      [
+        20.0,
+        64.0,
+        "CN1"
+      ],
+      [
+        107.4,
+        10.75,
+        "J1"
+      ],
+      [
+        34.0,
+        15.0,
+        "OLED"
+      ],
+      [
+        113.6,
+        10.75,
+        "FPC1"
+      ],
+      [
+        197.0,
+        88.0,
+        "U1"
+      ]
+    ],
+    "button_labels": [
+      {
+        "ref": "SW4",
+        "gamepad": "D-UP",
+        "role": "UP",
+        "x": 73.0,
+        "y": 26.0
+      },
+      {
+        "ref": "SW6",
+        "gamepad": "LS",
+        "role": "AUX_LEFT",
+        "x": 27.0,
+        "y": 53.0
+      },
+      {
+        "ref": "SW1",
+        "gamepad": "D-LEFT",
+        "role": "LEFT",
+        "x": 50.0,
+        "y": 49.5
+      },
+      {
+        "ref": "SW2",
+        "gamepad": "D-DOWN",
+        "role": "DOWN",
+        "x": 73.0,
+        "y": 50.5
+      },
+      {
+        "ref": "SW3",
+        "gamepad": "D-RIGHT",
+        "role": "RIGHT",
+        "x": 96.0,
+        "y": 55.0
+      },
+      {
+        "ref": "SW5",
+        "gamepad": "UP2-L",
+        "role": "OPT_UP_L",
+        "x": 96.0,
+        "y": 96.0
+      },
+      {
+        "ref": "SW7",
+        "gamepad": "X",
+        "role": "SQUARE",
+        "x": 128.0,
+        "y": 30.7
+      },
+      {
+        "ref": "SW8",
+        "gamepad": "Y",
+        "role": "TRIANGLE",
+        "x": 151.0,
+        "y": 27.2
+      },
+      {
+        "ref": "SW9",
+        "gamepad": "RB",
+        "role": "R1",
+        "x": 174.0,
+        "y": 26.0
+      },
+      {
+        "ref": "SW10",
+        "gamepad": "LB",
+        "role": "L1",
+        "x": 197.0,
+        "y": 27.2
+      },
+      {
+        "ref": "SW11",
+        "gamepad": "A",
+        "role": "CROSS",
+        "x": 128.0,
+        "y": 54.7
+      },
+      {
+        "ref": "SW12",
+        "gamepad": "B",
+        "role": "CIRCLE",
+        "x": 151.0,
+        "y": 51.2
+      },
+      {
+        "ref": "SW13",
+        "gamepad": "RT",
+        "role": "R2",
+        "x": 174.0,
+        "y": 50.0
+      },
+      {
+        "ref": "SW14",
+        "gamepad": "LT",
+        "role": "L2",
+        "x": 197.0,
+        "y": 51.2
+      },
+      {
+        "ref": "SW15",
+        "gamepad": "UP2-R",
+        "role": "OPT_UP_R",
+        "x": 125.0,
+        "y": 96.0
+      },
+      {
+        "ref": "SW16",
+        "gamepad": "RS",
+        "role": "OPT_2",
+        "x": 146.0,
+        "y": 75.0
+      }
+    ]
+  }
+}

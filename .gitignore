@@ -1,10 +1,59 @@
 Thumbs.db
 .DS_Store
+.codex/
+.agents/
+
+# Local scratch/history. Keep current project sources in case/, pcb/current, docs/, etc.
+archive/
+**/archive/
+*.bak
+*.bak-*
+*.FCBak
+*.tmp
+*.temp
+__pycache__/
+*.py[cod]
+tmp/
+temp/
 
 # Downloaded release artifacts are reproducible from scripts/download-gp2040ce.ps1.
-firmware/downloads/
+external/arm-gnu-toolchain-*/
+external/arm-gnu-toolchain-*.tar.xz
+external/gp2040-ce/downloads/
+external/gp2040-ce/GP2040-CE/
+external/gp2040-ce/
+external/hxxh/
+external/pico-sdk/
+external/node-v*-linux-x64/
+external/node-v*-linux-x64.tar.xz
+external/python/
+firmware/build/
+
+# Empty EasyEDA stubs accidentally created outside pcb/current.
+pcb/pcb-hitbox-joy-left-schematic-only.eprj2
+pcb/pcb-hitbox-joy-right-100x100-clean.eprj2
+
+# Old PCB export/check batches. Keep current Gerber folders/zips explicitly.
+pcb/gerber/check-*/
+pcb/gerber/*current-check-*.zip
+pcb/gerber/*outline-fix-*.zip
+
+# HXXH reverse-engineering scratch artifacts are derived/reference-only.
+case/**/freecad/hxxh-*
+case/**/preview/hxxh-*
+case/**/reports/hxxh-*
+case/**/source/hxxh-*
+case/**/source/hxxh-gerber-pcb/
+case/**/scripts/build_hxxh_*.py
+case/**/scripts/extract_hxxh_*.py
+docs/previews/hxxh-*
+
+# Old planar-layout iterations. Keep current v8 files and rendered previews.
+layout/source/flatbox-split-layout-v[1-7].*
+
+# Keep extracted STEP models; source archives are not needed for normal use.
+docs/component-models/step/*.zip
 
 # Local notes from PCB vendors, slicers, and assembly runs.
 manufacturing/
 *.log
-

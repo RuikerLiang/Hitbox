@@ -17,15 +17,23 @@ firmware:
   upstream: OpenStickCommunity/GP2040-CE
   release_asset_pattern: GP2040-CE_*_FlatboxRev5.uf2
   download_script: scripts/download-gp2040ce.ps1
-  ignored_output_dir: firmware/downloads
+  ignored_output_dir: external/gp2040-ce/downloads
+  pico_sdk_path: external/pico-sdk
+  archlinux_env: firmware/env/archlinux-gp2040ce.sh
 
 dependencies:
   submodules:
     - path: external/flatbox
       url: https://github.com/jfedor2/flatbox
       reason: Direct source for PCB Gerber, case STL, and buttoncaps.
+  reference_packages:
+    - path: external/hxxh
+      reason: HXXH acrylic/CNC and Gerber reference package.
+    - path: external/keyswitches.pretty
+      reason: Imported KiCad MX/Kailh switch socket footprint source.
+    - path: external/pico-sdk
+      reason: Local Raspberry Pi Pico SDK checkout for firmware builds; ignored and reproducible.
   release_artifacts:
     - name: GP2040-CE FlatboxRev5 UF2
       url: https://github.com/OpenStickCommunity/GP2040-CE/releases
       reason: Firmware is consumed as a release artifact, not as source code.
-

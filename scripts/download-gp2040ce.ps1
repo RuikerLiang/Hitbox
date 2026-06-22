@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$OutputDir = (Join-Path $PSScriptRoot '..\firmware\downloads'),
+    [string]$OutputDir = (Join-Path $PSScriptRoot '..\external\gp2040-ce\downloads'),
     [string]$Board = 'FlatboxRev5',
     [switch]$Passthrough,
     [switch]$List
@@ -48,4 +48,3 @@ $hash = Get-FileHash -Algorithm SHA256 -LiteralPath $outFile
     Path = (Resolve-Path -LiteralPath $outFile).Path
     SHA256 = $hash.Hash
 }
-

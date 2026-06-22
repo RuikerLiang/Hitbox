@@ -1,18 +1,25 @@
 # External Dependencies
 
-本目录只放需要固定版本的外部项目。
+This directory contains third-party sources, downloaded release artifacts, and reference packages that should not live in the project root.
 
-## Submodules
-
-| 路径 | 仓库 | 用途 |
+| Path | Type | Purpose |
 | --- | --- | --- |
-| `external/flatbox` | https://github.com/jfedor2/flatbox | Flatbox rev5 PCB、3D 外壳、键帽和上游说明。 |
+| `external/flatbox` | git submodule | Upstream Flatbox hardware reference. |
+| `external/hxxh` | unpacked third-party package | HXXH acrylic/CNC and Gerber reference package. |
+| `external/keyswitches.pretty` | imported footprint library | KiCad MX/Kailh switch socket footprint source. |
+| `external/gp2040-ce` | downloaded release artifact area | GP2040-CE UF2 files and notes. |
+| `external/pico-sdk` | local SDK checkout | Raspberry Pi Pico SDK for custom firmware builds; ignored by git and reproducible. |
 
-同步命令：
+Submodule sync:
 
 ```powershell
 git submodule update --init --recursive
 ```
 
-更新 Flatbox 到上游新版本时，先在临时分支验证 Gerber/STL/README 是否仍是 rev5 目标，再提交 submodule 指针变更。
+Downloaded UF2 files are reproducible with `scripts/download-gp2040ce.ps1` and are ignored under `external/gp2040-ce/downloads/`.
 
+The Pico SDK checkout is also local/reproducible:
+
+```powershell
+wsl.exe -d archlinux --cd /mnt/d/zkr/WorkSpace/hitbox -- bash -lc "git clone https://github.com/raspberrypi/pico-sdk.git external/pico-sdk && git -C external/pico-sdk submodule update --init"
+```

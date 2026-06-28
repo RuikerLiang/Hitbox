@@ -1,47 +1,10 @@
 # Hitbox Project
 
-This repository collects the PCB, case, firmware notes, and external references for the split 100 x 100 mm hitbox controller project.
-
-## Directory Layout
+This repository is split by hardware revision.
 
 | Path | Purpose |
 | --- | --- |
-| `case/` | Acrylic/CNC enclosure source, scripts, previews, reports, and case archives. |
-| `pcb/` | Current EasyEDA projects, Gerber exports, and PCB archives. |
-| `docs/` | Build notes, checklists, images, previews, and reference notes. |
-| `firmware/` | Project-owned firmware source/config work only. |
-| `external/` | Third-party projects, imported libraries, HXXH package, and downloaded UF2 artifacts. |
-| `layout/` | Planar layout source files and printable previews. |
-| `scripts/` | Repeatable project scripts. |
-| `tools/` | Local helper tools. |
-| `archive/` | Temporary or superseded root-level outputs. |
+| `v1/` | Deprecated reference only. The MX-compatible switch footprint used in v1 has a suspected mirror/orientation problem; do not use v1 for PCB ordering or new derivatives. |
+| `v2/` | Next PCB-level redesign: screw holes, Kailh low-profile switch footprints, reduced ground stitching vias, and custom silkscreen artwork. |
 
-## Current PCB Projects
-
-- Left board: `pcb/current/pcb-hitbox-joy-left-schematic-only.eprj2`
-- Right board: `pcb/current/pcb-hitbox-joy-right-100x100-clean.eprj2`
-
-Historical PCB files and imported references are under `pcb/archive/`.
-
-## External References
-
-- `external/flatbox`: upstream Flatbox submodule.
-- `external/hxxh`: HXXH acrylic/CNC and Gerber reference package.
-- `external/keyswitches.pretty`: imported KiCad switch footprint library.
-- `external/gp2040-ce`: downloaded GP2040-CE UF2 release artifacts.
-
-Initialize submodules with:
-
-```powershell
-git submodule update --init --recursive
-```
-
-Refresh the GP2040-CE FlatboxRev5 UF2 with:
-
-```powershell
-.\scripts\download-gp2040ce.ps1
-```
-
-## Planning Rule
-
-Before changing layout, PCB placement, schematic pin maps, or case geometry, update and follow `plan.md`.
+Use `v1/plan.md` for the archived/current v1 design record. Use `v2/plan.md` for all new v2 PCB and case decisions.

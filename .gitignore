@@ -2,9 +2,12 @@ Thumbs.db
 .DS_Store
 .codex/
 .agents/
+.tmp-*
 
-# Local scratch/history. Keep current project sources in case/, pcb/current, docs/, etc.
+# Local scratch/history. Keep current project sources in versioned folders.
 archive/
+v*/archive/
+v*/**/archive/
 **/archive/
 *.bak
 *.bak-*
@@ -23,20 +26,40 @@ external/gp2040-ce/downloads/
 external/gp2040-ce/GP2040-CE/
 external/gp2040-ce/
 external/hxxh/
+external/flatbox/
 external/pico-sdk/
 external/node-v*-linux-x64/
 external/node-v*-linux-x64.tar.xz
 external/python/
+v*/external/arm-gnu-toolchain-*/
+v*/external/arm-gnu-toolchain-*.tar.xz
+v*/external/gp2040-ce/downloads/
+v*/external/gp2040-ce/GP2040-CE/
+v*/external/gp2040-ce/
+v*/external/hxxh/
+v*/external/flatbox/
+v*/external/pico-sdk/
+v*/external/node-v*-linux-x64/
+v*/external/node-v*-linux-x64.tar.xz
+v*/external/python/
 firmware/build/
+v*/firmware/build/
 
 # Empty EasyEDA stubs accidentally created outside pcb/current.
 pcb/pcb-hitbox-joy-left-schematic-only.eprj2
 pcb/pcb-hitbox-joy-right-100x100-clean.eprj2
+v*/pcb/pcb-hitbox-joy-left-schematic-only.eprj2
+v*/pcb/pcb-hitbox-joy-right-100x100-clean.eprj2
+v*/pcb/current/*_backup/
+v*/pcb/current/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*
 
 # Old PCB export/check batches. Keep current Gerber folders/zips explicitly.
 pcb/gerber/check-*/
 pcb/gerber/*current-check-*.zip
 pcb/gerber/*outline-fix-*.zip
+v*/pcb/gerber/check-*/
+v*/pcb/gerber/*current-check-*.zip
+v*/pcb/gerber/*outline-fix-*.zip
 
 # HXXH reverse-engineering scratch artifacts are derived/reference-only.
 case/**/freecad/hxxh-*
@@ -46,13 +69,23 @@ case/**/source/hxxh-*
 case/**/source/hxxh-gerber-pcb/
 case/**/scripts/build_hxxh_*.py
 case/**/scripts/extract_hxxh_*.py
+v*/case/**/freecad/hxxh-*
+v*/case/**/preview/hxxh-*
+v*/case/**/reports/hxxh-*
+v*/case/**/source/hxxh-*
+v*/case/**/source/hxxh-gerber-pcb/
+v*/case/**/scripts/build_hxxh_*.py
+v*/case/**/scripts/extract_hxxh_*.py
 docs/previews/hxxh-*
+v*/docs/previews/hxxh-*
 
 # Old planar-layout iterations. Keep current v8 files and rendered previews.
 layout/source/flatbox-split-layout-v[1-7].*
+v*/layout/source/flatbox-split-layout-v[1-7].*
 
 # Keep extracted STEP models; source archives are not needed for normal use.
 docs/component-models/step/*.zip
+v*/docs/component-models/step/*.zip
 
 # Local notes from PCB vendors, slicers, and assembly runs.
 manufacturing/

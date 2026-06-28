@@ -1,0 +1,14 @@
+project:
+  name: hitbox-v2
+  type: diy-leverless-controller
+  base_version: ../v1
+  stage: pcb-redesign
+
+pcb_goals:
+  add_mounting_holes: true
+  switch_footprint: kailh-low-profile
+  reduce_ground_stitching_vias: true
+  add_silkscreen_artwork: true
+
+case_policy:
+  derive_after_pcb_geometry_stable: true

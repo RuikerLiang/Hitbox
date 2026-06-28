@@ -1,0 +1,590 @@
+﻿{
+    "name":  "flatbox split planar layout v10 corner mounting holes",
+    "units":  "mm",
+    "status":  "v2 corner mounting-hole placement draft; PCB routing not included",
+    "coordinate_system":  {
+                              "origin":  "top-left corner of each 100x100 board",
+                              "x_direction":  "right",
+                              "y_direction":  "down",
+                              "assembly":  "left board global x=0..100, right board global x=100..200"
+                          },
+    "assumptions":  {
+                        "board_width":  100,
+                        "board_height":  100,
+                        "keycap_outer_diameter":  22.5,
+                        "minimum_keycap_clearance_target":  0.5,
+                        "mx_footprint_body":  {
+                                                  "w":  15.6,
+                                                  "h":  15.6
+                                              },
+                        "mx_pad_hole_envelope_from_pcb":  {
+                                                              "w":  16.4,
+                                                              "h":  12.8
+                                                          },
+                        "note":  "v10 moves components and switches as needed so every 100x100 PCB can use four corner M3 mounting holes at (6,6), (94,6), (6,94), and (94,94). Drill diameter is 3.2mm with a 7.0mm keepout/head-clearance planning circle.",
+                        "mounting_hole_drill_diameter":  3.2,
+                        "mounting_hole_keepout_diameter":  7,
+                        "mounting_hole_edge_center_min":  6
+                    },
+    "component_size_sources":  {
+                                   "mx_switch":  "EasyEDA API, Kailh_socket_MX_optional pad/hole envelope measured from current SW6/SW10 footprint; keycap envelope is a mechanical assumption.",
+                                   "cn1_5pin":  "EasyEDA component property for S5B-XH-A(LF)(SN): board body 14.9 x 11.5mm.",
+                                   "ffc_12pin":  "FPC-05F-12PH20, 12P 0.5mm; body shown as compact connector placement envelope, not a cable-bend envelope.",
+                                   "oled":  "EasyEDA component property HS91L02W2C01: footprint L38.0 W12.0, display range 22.384 x 5.584mm.",
+                                   "rp2040_zero":  "RP2040-Zero module placement envelope, back side, USB toward top."
+                               },
+    "boards":  {
+                   "left":  {
+                                "origin_assembly":  {
+                                                        "x":  0,
+                                                        "y":  0
+                                                    },
+                                "size":  {
+                                             "w":  100,
+                                             "h":  100
+                                         },
+                                "components":  [
+                                                   {
+                                                       "ref":  "SW4",
+                                                       "role":  "UP",
+                                                       "type":  "mx_switch_socket",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  68,
+                                                                      "y":  18
+                                                                  },
+                                                       "keycap_diameter":  22.5,
+                                                       "body":  {
+                                                                    "w":  15.6,
+                                                                    "h":  15.6
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  16.4,
+                                                                            "h":  12.8
+                                                                        },
+                                                       "notes":  "Moved slightly right/down to keep clearance from OLED1 while preserving the UP arc."
+                                                   },
+                                                   {
+                                                       "ref":  "SW6",
+                                                       "role":  "AUX_LEFT",
+                                                       "type":  "mx_switch_socket",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  17.0,
+                                                                      "y":  43.0
+                                                                  },
+                                                       "keycap_diameter":  22.5,
+                                                       "body":  {
+                                                                    "w":  15.6,
+                                                                    "h":  15.6
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  16.4,
+                                                                            "h":  12.8
+                                                                        }
+                                                   },
+                                                   {
+                                                       "ref":  "SW1",
+                                                       "role":  "LEFT",
+                                                       "type":  "mx_switch_socket",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  40.0,
+                                                                      "y":  39.5
+                                                                  },
+                                                       "keycap_diameter":  22.5,
+                                                       "body":  {
+                                                                    "w":  15.6,
+                                                                    "h":  15.6
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  16.4,
+                                                                            "h":  12.8
+                                                                        }
+                                                   },
+                                                   {
+                                                       "ref":  "SW2",
+                                                       "role":  "DOWN",
+                                                       "type":  "mx_switch_socket",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  63.0,
+                                                                      "y":  40.5
+                                                                  },
+                                                       "keycap_diameter":  22.5,
+                                                       "body":  {
+                                                                    "w":  15.6,
+                                                                    "h":  15.6
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  16.4,
+                                                                            "h":  12.8
+                                                                        }
+                                                   },
+                                                   {
+                                                       "ref":  "SW3",
+                                                       "role":  "RIGHT",
+                                                       "type":  "mx_switch_socket",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  86.0,
+                                                                      "y":  45.0
+                                                                  },
+                                                       "keycap_diameter":  22.5,
+                                                       "body":  {
+                                                                    "w":  15.6,
+                                                                    "h":  15.6
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  16.4,
+                                                                            "h":  12.8
+                                                                        }
+                                                   },
+                                                   {
+                                                       "ref":  "SW5",
+                                                       "role":  "OPT_UP_L",
+                                                       "type":  "mx_switch_socket",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  76,
+                                                                      "y":  86
+                                                                  },
+                                                       "keycap_diameter":  22.5,
+                                                       "body":  {
+                                                                    "w":  15.6,
+                                                                    "h":  15.6
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  16.4,
+                                                                            "h":  12.8
+                                                                        },
+                                                       "notes":  "Moved inward from lower-right so LH4 can be a corner mounting hole."
+                                                   },
+                                                   {
+                                                       "ref":  "CN1",
+                                                       "role":  "joystick_5pin",
+                                                       "type":  "S5B-XH-A(LF)(SN)",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  10.0,
+                                                                      "y":  65.0
+                                                                  },
+                                                       "body":  {
+                                                                    "w":  11.5,
+                                                                    "h":  14.9
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  4.0,
+                                                                            "h":  13.0
+                                                                        },
+                                                       "pin_order":  [
+                                                                         "GND",
+                                                                         "LEFT",
+                                                                         "RIGHT",
+                                                                         "DOWN",
+                                                                         "UP"
+                                                                     ]
+                                                   },
+                                                   {
+                                                       "ref":  "J1",
+                                                       "role":  "left_to_right_12pin",
+                                                       "type":  "FPC-05F-12PH20",
+                                                       "side":  "back",
+                                                       "center":  {
+                                                                      "x":  97.4,
+                                                                      "y":  65
+                                                                  },
+                                                       "body":  {
+                                                                    "w":  5.0,
+                                                                    "h":  8.5
+                                                                },
+                                                       "pad_envelope":  {
+                                                                            "w":  3.2,
+                                                                            "h":  8.7
+                                                                        },
+                                                       "orientation":  "vertical",
+                                                       "notes":  "Moved down along the seam to free the upper-right corner mounting hole."
+                                                   },
+                                                   {
+                                                       "ref":  "OLED1",
+                                                       "role":  "0.91_oled_i2c",
+                                                       "type":  "HS91L02W2C01",
+                                                       "side":  "front",
+                                                       "center":  {
+                                                                      "x":  32,
+                                                                      "y":  14
+                                                                  },
+                                                       "body":  {
+                                                                    "w":  38.0,
+                                                                    "h":  12.0
+                                                                },
+                                                       "visible_window":  {
+                                                                              "w":  22.384,
+                                                                              "h":  5.584
+                                                                          },
+                                                       "pad_envelope":  {
+                                                                            "w":  2.0,
+                                                                            "h":  9.2
+                                                                        },
+                                                       "pin_order":  [
+                                                                         "GND",
+                                                                         "VCC",
+                                                                         "SCL",
+                                                                         "SDA"
+                                                                     ],
+                                                       "notes":  "Moved inward from upper-left so LH1 can be a real corner mounting hole. Bbox is x=13..51, y=8..20."
+                                                   }
+                                               ],
+                                "mounting_holes":  [
+                                                       {
+                                                           "ref":  "H1",
+                                                           "role":  "mounting_hole",
+                                                           "type":  "M3_clearance_NPTH",
+                                                           "center":  {
+                                                                          "x":  6,
+                                                                          "y":  6
+                                                                      },
+                                                           "drill_diameter":  3.2,
+                                                           "keepout_diameter":  7,
+                                                           "notes":  "Top-left corner mounting hole."
+                                                       },
+                                                       {
+                                                           "ref":  "H2",
+                                                           "role":  "mounting_hole",
+                                                           "type":  "M3_clearance_NPTH",
+                                                           "center":  {
+                                                                          "x":  94,
+                                                                          "y":  6
+                                                                      },
+                                                           "drill_diameter":  3.2,
+                                                           "keepout_diameter":  7,
+                                                           "notes":  "Top-right corner mounting hole."
+                                                       },
+                                                       {
+                                                           "ref":  "H3",
+                                                           "role":  "mounting_hole",
+                                                           "type":  "M3_clearance_NPTH",
+                                                           "center":  {
+                                                                          "x":  6,
+                                                                          "y":  94
+                                                                      },
+                                                           "drill_diameter":  3.2,
+                                                           "keepout_diameter":  7,
+                                                           "notes":  "Bottom-left corner mounting hole."
+                                                       },
+                                                       {
+                                                           "ref":  "H4",
+                                                           "role":  "mounting_hole",
+                                                           "type":  "M3_clearance_NPTH",
+                                                           "center":  {
+                                                                          "x":  94,
+                                                                          "y":  94
+                                                                      },
+                                                           "drill_diameter":  3.2,
+                                                           "keepout_diameter":  7,
+                                                           "notes":  "Bottom-right corner mounting hole."
+                                                       }
+                                                   ]
+                            },
+                   "right":  {
+                                 "origin_assembly":  {
+                                                         "x":  100,
+                                                         "y":  0
+                                                     },
+                                 "size":  {
+                                              "w":  100,
+                                              "h":  100
+                                          },
+                                 "components":  [
+                                                    {
+                                                        "ref":  "FPC1",
+                                                        "role":  "right_to_left_12pin",
+                                                        "type":  "FPC-05F-12PH20",
+                                                        "side":  "back",
+                                                        "center":  {
+                                                                       "x":  2.6,
+                                                                       "y":  65
+                                                                   },
+                                                        "body":  {
+                                                                     "w":  5.0,
+                                                                     "h":  8.5
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  3.2,
+                                                                             "h":  8.7
+                                                                         },
+                                                        "orientation":  "vertical",
+                                                        "notes":  "Moved down along the seam to free the upper-left corner mounting hole."
+                                                    },
+                                                    {
+                                                        "ref":  "U1",
+                                                        "role":  "rp2040_zero",
+                                                        "type":  "RP2040-Zero",
+                                                        "side":  "back",
+                                                        "center":  {
+                                                                       "x":  86,
+                                                                       "y":  70
+                                                                   },
+                                                        "body":  {
+                                                                     "w":  24.0,
+                                                                     "h":  18.0
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  24.0,
+                                                                             "h":  18.0
+                                                                         },
+                                                        "orientation":  "usb_to_right",
+                                                        "notes":  "Moved upward from the lower-right corner so RH4 can be a corner mounting hole while keeping USB to the right."
+                                                    },
+                                                    {
+                                                        "ref":  "SW7",
+                                                        "role":  "SQUARE",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  14,
+                                                                       "y":  21.5
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Adjusted for top-left corner screw clearance while preserving action-key arc."
+                                                    },
+                                                    {
+                                                        "ref":  "SW8",
+                                                        "role":  "TRIANGLE",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  38,
+                                                                       "y":  18.5
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Adjusted for revised top-row arc."
+                                                    },
+                                                    {
+                                                        "ref":  "SW9",
+                                                        "role":  "R1",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  62,
+                                                                       "y":  18
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Adjusted for revised top-row arc."
+                                                    },
+                                                    {
+                                                        "ref":  "SW10",
+                                                        "role":  "L1",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  86,
+                                                                       "y":  20
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Moved slightly down so RH2 can be a corner mounting hole."
+                                                    },
+                                                    {
+                                                        "ref":  "SW11",
+                                                        "role":  "CROSS",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  17.0,
+                                                                       "y":  44.7
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         }
+                                                    },
+                                                    {
+                                                        "ref":  "SW12",
+                                                        "role":  "CIRCLE",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  40,
+                                                                       "y":  41.8
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Slightly adjusted to keep row spacing after top-row move."
+                                                    },
+                                                    {
+                                                        "ref":  "SW13",
+                                                        "role":  "R2",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  63,
+                                                                       "y":  41.5
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Slightly adjusted to keep row spacing after top-row move."
+                                                    },
+                                                    {
+                                                        "ref":  "SW14",
+                                                        "role":  "L2",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  86,
+                                                                       "y":  43.5
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Moved down to preserve clearance from SW10."
+                                                    },
+                                                    {
+                                                        "ref":  "SW15",
+                                                        "role":  "OPT_UP_R",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  24,
+                                                                       "y":  86
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         },
+                                                        "notes":  "Moved inward from lower-left so RH3 can be a corner mounting hole."
+                                                    },
+                                                    {
+                                                        "ref":  "SW16",
+                                                        "role":  "OPT_2",
+                                                        "type":  "mx_switch_socket",
+                                                        "side":  "front",
+                                                        "center":  {
+                                                                       "x":  35.0,
+                                                                       "y":  65.0
+                                                                   },
+                                                        "keycap_diameter":  22.5,
+                                                        "body":  {
+                                                                     "w":  15.6,
+                                                                     "h":  15.6
+                                                                 },
+                                                        "pad_envelope":  {
+                                                                             "w":  16.4,
+                                                                             "h":  12.8
+                                                                         }
+                                                    }
+                                                ],
+                                 "mounting_holes":  [
+                                                        {
+                                                            "ref":  "H1",
+                                                            "role":  "mounting_hole",
+                                                            "type":  "M3_clearance_NPTH",
+                                                            "center":  {
+                                                                           "x":  6,
+                                                                           "y":  6
+                                                                       },
+                                                            "drill_diameter":  3.2,
+                                                            "keepout_diameter":  7,
+                                                            "notes":  "Top-left corner mounting hole."
+                                                        },
+                                                        {
+                                                            "ref":  "H2",
+                                                            "role":  "mounting_hole",
+                                                            "type":  "M3_clearance_NPTH",
+                                                            "center":  {
+                                                                           "x":  94,
+                                                                           "y":  6
+                                                                       },
+                                                            "drill_diameter":  3.2,
+                                                            "keepout_diameter":  7,
+                                                            "notes":  "Top-right corner mounting hole."
+                                                        },
+                                                        {
+                                                            "ref":  "H3",
+                                                            "role":  "mounting_hole",
+                                                            "type":  "M3_clearance_NPTH",
+                                                            "center":  {
+                                                                           "x":  6,
+                                                                           "y":  94
+                                                                       },
+                                                            "drill_diameter":  3.2,
+                                                            "keepout_diameter":  7,
+                                                            "notes":  "Bottom-left corner mounting hole."
+                                                        },
+                                                        {
+                                                            "ref":  "H4",
+                                                            "role":  "mounting_hole",
+                                                            "type":  "M3_clearance_NPTH",
+                                                            "center":  {
+                                                                           "x":  94,
+                                                                           "y":  94
+                                                                       },
+                                                            "drill_diameter":  3.2,
+                                                            "keepout_diameter":  7,
+                                                            "notes":  "Bottom-right corner mounting hole."
+                                                        }
+                                                    ]
+                             }
+               }
+}

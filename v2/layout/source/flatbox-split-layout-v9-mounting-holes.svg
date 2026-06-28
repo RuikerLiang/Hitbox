@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 3px; fill: #172033; }
+    .small { font-size: 2.2px; }
+    .tiny { font-size: 1.9px; }
+    .board { fill: #fbfdff; stroke: #0f172a; stroke-width: 0.35; }
+    .seam { stroke: #dc2626; stroke-width: 0.35; stroke-dasharray: 2 1; }
+    .tick { stroke: #94a3b8; stroke-width: 0.12; }
+    .axisText { font-size: 1.8px; fill: #64748b; }
+    .cap { fill: #60a5fa; fill-opacity: 0.07; stroke: #2563eb; stroke-width: 0.22; }
+    .body { fill: none; stroke: #16a34a; stroke-width: 0.32; }
+    .pads { fill: none; stroke: #7c3aed; stroke-width: 0.25; stroke-dasharray: 1 0.7; }
+    .center { fill: #1d4ed8; }
+    .conn { fill: #fde68a; fill-opacity: 0.55; stroke: #a16207; stroke-width: 0.3; }
+    .back { fill: #fecaca; fill-opacity: 0.55; stroke: #991b1b; stroke-width: 0.3; stroke-dasharray: 1.5 0.8; }
+    .module { fill: #bbf7d0; fill-opacity: 0.65; stroke: #166534; stroke-width: 0.3; }
+    .window { fill: #111827; fill-opacity: 0.75; stroke: #111827; stroke-width: 0.2; }
+    .curve { fill: none; stroke: #0ea5e9; stroke-width: 0.25; stroke-dasharray: 1 1; }
+    .dim { stroke: #64748b; stroke-width: 0.2; marker-start: url(#arrow); marker-end: url(#arrow); }
+    .mountKeepout { fill: #fed7aa; fill-opacity: 0.38; stroke: #f97316; stroke-width: 0.24; stroke-dasharray: 1 0.7; }
+    .mountDrill { fill: #ffffff; fill-opacity: 0.92; stroke: #ea580c; stroke-width: 0.32; }
+    .mountCross { stroke: #ea580c; stroke-width: 0.18; }
+    .mountLabel { font-size: 2.0px; fill: #c2410c; font-weight: bold; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto">
+      <path d="M0,0 L4,2 L0,4 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="297" height="210" fill="white"/>
+  <text x="44" y="25">Flatbox split planar layout v9 - mounting-hole plan, A4 landscape, 1:1 board scale</text>
+  <text x="44" y="30" class="small">Blue circle = 22.5mm keycap envelope. Green square = MX footprint body. Purple dashed = pad/hole envelope. Red dashed = back-side part.</text>
+  <text x="44" y="35" class="small" fill="#166534">v9: v8 placement plus preliminary M3 PCB mounting holes. Orange circle = 7.0mm keepout/head clearance; white circle = 3.2mm drill.</text>
+  <g transform="translate(44 43)">
+    <rect class="board" x="0" y="0" width="100" height="100" rx="2"/>
+    <rect class="board" x="100" y="0" width="100" height="100" rx="2"/>
+    <line class="seam" x1="100" y1="-6" x2="100" y2="106"/>
+    <text x="2" y="-5">LEFT 100x100</text>
+    <text x="102" y="-5">RIGHT 100x100</text>
+    <text x="93" y="-5" fill="#dc2626">seam</text>
+    <line class="dim" x1="0" y1="108" x2="200" y2="108"/>
+    <text x="86" y="114">200mm assembly width</text>
+    <line class="dim" x1="-8" y1="0" x2="-8" y2="100"/>
+    <text x="-18" y="53" transform="rotate(-90 -18 53)">100mm</text>
+
+    <g id="ticks">
+      <g>
+        <line class="tick" x1="0" y1="-2" x2="0" y2="100"/><text class="axisText" x="-1.5" y="-3.2">0</text>
+        <line class="tick" x1="10" y1="-1" x2="10" y2="100"/><text class="axisText" x="8.2" y="-3.2">10</text>
+        <line class="tick" x1="20" y1="-1" x2="20" y2="100"/><text class="axisText" x="18.2" y="-3.2">20</text>
+        <line class="tick" x1="30" y1="-1" x2="30" y2="100"/><text class="axisText" x="28.2" y="-3.2">30</text>
+        <line class="tick" x1="40" y1="-1" x2="40" y2="100"/><text class="axisText" x="38.2" y="-3.2">40</text>
+        <line class="tick" x1="50" y1="-1" x2="50" y2="100"/><text class="axisText" x="48.2" y="-3.2">50</text>
+        <line class="tick" x1="60" y1="-1" x2="60" y2="100"/><text class="axisText" x="58.2" y="-3.2">60</text>
+        <line class="tick" x1="70" y1="-1" x2="70" y2="100"/><text class="axisText" x="68.2" y="-3.2">70</text>
+        <line class="tick" x1="80" y1="-1" x2="80" y2="100"/><text class="axisText" x="78.2" y="-3.2">80</text>
+        <line class="tick" x1="90" y1="-1" x2="90" y2="100"/><text class="axisText" x="88.2" y="-3.2">90</text>
+        <line class="tick" x1="100" y1="-2" x2="100" y2="100"/><text class="axisText" x="96.2" y="-3.2">100/0</text>
+        <line class="tick" x1="110" y1="-1" x2="110" y2="100"/><text class="axisText" x="108.2" y="-3.2">10</text>
+        <line class="tick" x1="120" y1="-1" x2="120" y2="100"/><text class="axisText" x="118.2" y="-3.2">20</text>
+        <line class="tick" x1="130" y1="-1" x2="130" y2="100"/><text class="axisText" x="128.2" y="-3.2">30</text>
+        <line class="tick" x1="140" y1="-1" x2="140" y2="100"/><text class="axisText" x="138.2" y="-3.2">40</text>
+        <line class="tick" x1="150" y1="-1" x2="150" y2="100"/><text class="axisText" x="148.2" y="-3.2">50</text>
+        <line class="tick" x1="160" y1="-1" x2="160" y2="100"/><text class="axisText" x="158.2" y="-3.2">60</text>
+        <line class="tick" x1="170" y1="-1" x2="170" y2="100"/><text class="axisText" x="168.2" y="-3.2">70</text>
+        <line class="tick" x1="180" y1="-1" x2="180" y2="100"/><text class="axisText" x="178.2" y="-3.2">80</text>
+        <line class="tick" x1="190" y1="-1" x2="190" y2="100"/><text class="axisText" x="188.2" y="-3.2">90</text>
+        <line class="tick" x1="200" y1="-2" x2="200" y2="100"/><text class="axisText" x="196.2" y="-3.2">100</text>
+      </g>
+      <g>
+        <line class="tick" x1="-2" y1="0" x2="200" y2="0"/><text class="axisText" x="-5" y="0.8">0</text><text class="axisText" x="202" y="0.8">0</text>
+        <line class="tick" x1="-1" y1="10" x2="200" y2="10"/><text class="axisText" x="-7" y="10.8">10</text><text class="axisText" x="202" y="10.8">10</text>
+        <line class="tick" x1="-1" y1="20" x2="200" y2="20"/><text class="axisText" x="-7" y="20.8">20</text><text class="axisText" x="202" y="20.8">20</text>
+        <line class="tick" x1="-1" y1="30" x2="200" y2="30"/><text class="axisText" x="-7" y="30.8">30</text><text class="axisText" x="202" y="30.8">30</text>
+        <line class="tick" x1="-1" y1="40" x2="200" y2="40"/><text class="axisText" x="-7" y="40.8">40</text><text class="axisText" x="202" y="40.8">40</text>
+        <line class="tick" x1="-1" y1="50" x2="200" y2="50"/><text class="axisText" x="-7" y="50.8">50</text><text class="axisText" x="202" y="50.8">50</text>
+        <line class="tick" x1="-1" y1="60" x2="200" y2="60"/><text class="axisText" x="-7" y="60.8">60</text><text class="axisText" x="202" y="60.8">60</text>
+        <line class="tick" x1="-1" y1="70" x2="200" y2="70"/><text class="axisText" x="-7" y="70.8">70</text><text class="axisText" x="202" y="70.8">70</text>
+        <line class="tick" x1="-1" y1="80" x2="200" y2="80"/><text class="axisText" x="-7" y="80.8">80</text><text class="axisText" x="202" y="80.8">80</text>
+        <line class="tick" x1="-1" y1="90" x2="200" y2="90"/><text class="axisText" x="-7" y="90.8">90</text><text class="axisText" x="202" y="90.8">90</text>
+        <line class="tick" x1="-2" y1="100" x2="200" y2="100"/><text class="axisText" x="-9" y="100.8">100</text><text class="axisText" x="202" y="100.8">100</text>
+      </g>
+    </g>
+
+    <path class="curve" d="M17 43 C32 37, 48 37, 63 40.5 S78 46, 86 45"/>
+    <path class="curve" d="M117 20.7 C132 14, 151 14, 163 16 S184 19, 186 17.2"/>
+    <path class="curve" d="M117 44.7 C132 38, 151 38, 163 40 S184 43, 186 41.2"/>
+
+    <g id="left">
+      <g transform="translate(24 14)"><rect class="module" x="-19" y="-6" width="38" height="12" rx="0.6"/><rect class="window" x="-11.192" y="-2.792" width="22.384" height="5.584" rx="0.3"/><rect class="pads" x="-1" y="-4.6" width="2" height="9.2"/><circle class="center" r="0.55"/><text class="tiny" x="-15" y="-8">OLED1 front 38x12</text></g>
+      <g transform="translate(63 16)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW4</text><text class="tiny" x="-2" y="12">UP</text></g>
+      <g transform="translate(17 43)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW6</text></g>
+      <g transform="translate(40 39.5)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW1</text><text class="tiny" x="-4.5" y="12">LEFT</text></g>
+      <g transform="translate(63 40.5)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW2</text><text class="tiny" x="-5" y="12">DOWN</text></g>
+      <g transform="translate(86 45)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW3</text><text class="tiny" x="-5" y="12">RIGHT</text></g>
+      <g transform="translate(86 86)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW5</text><text class="tiny" x="-8" y="12">OPT_UP_L</text></g>
+      <g transform="translate(10 65)"><rect class="conn" x="-5.75" y="-7.45" width="11.5" height="14.9" rx="0.6"/><rect class="pads" x="-2" y="-6.5" width="4" height="13"/><circle class="center" r="0.55"/><text x="-4.5" y="-9">CN1</text><text class="tiny" x="-4.5" y="10">5Pin</text></g>
+      <g transform="translate(97.4 7)"><rect class="back" x="-2.5" y="-4.25" width="5" height="8.5" rx="0.4"/><rect class="pads" x="-1.6" y="-4.35" width="3.2" height="8.7"/><circle class="center" r="0.55"/><text class="tiny" x="-13" y="7.5">J1 back</text></g>
+    </g>
+
+    <g id="right" transform="translate(100 0)">
+      <g transform="translate(2.6 7)"><rect class="back" x="-2.5" y="-4.25" width="5" height="8.5" rx="0.4"/><rect class="pads" x="-1.6" y="-4.35" width="3.2" height="8.7"/><circle class="center" r="0.55"/><text class="tiny" x="2.5" y="7.5">FPC1 back</text></g>
+      <g transform="translate(86 89)"><rect class="back" x="-12" y="-9" width="24" height="18" rx="0.7"/><circle class="center" r="0.55"/><text class="tiny" x="-7" y="-11">U1 back</text><text class="tiny" x="3" y="-13.5">USB right</text></g>
+      <g transform="translate(17 20.7)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW7</text><text class="tiny" x="-7" y="12">SQUARE</text></g>
+      <g transform="translate(40 17.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW8</text><text class="tiny" x="-8" y="12">TRIANGLE</text></g>
+      <g transform="translate(63 16)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-5" y="-10">SW9</text><text class="tiny" x="-2" y="12">R1</text></g>
+      <g transform="translate(86 17.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW10</text><text class="tiny" x="-2" y="12">L1</text></g>
+      <g transform="translate(17 44.7)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW11</text><text class="tiny" x="-5" y="12">CROSS</text></g>
+      <g transform="translate(40 41.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW12</text><text class="tiny" x="-5.5" y="12">CIRCLE</text></g>
+      <g transform="translate(63 40)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW13</text><text class="tiny" x="-2" y="12">R2</text></g>
+      <g transform="translate(86 41.2)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW14</text><text class="tiny" x="-2" y="12">L2</text></g>
+      <g transform="translate(14 86)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW15</text><text class="tiny" x="-8" y="12">OPT_UP_R</text></g>
+      <g transform="translate(35 65)"><circle class="cap" r="11.25"/><rect class="body" x="-7.8" y="-7.8" width="15.6" height="15.6"/><rect class="pads" x="-8.2" y="-6.4" width="16.4" height="12.8"/><circle class="center" r="0.75"/><text x="-6" y="-10">SW16</text><text class="tiny" x="-4" y="12">OPT_2</text></g>
+    </g>
+
+    <g id="mounting-holes-v9">
+      <g transform="translate(6 30)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">LH1</text></g>
+      <g transform="translate(82 6)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">LH2</text></g>
+      <g transform="translate(6 94)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">LH3</text></g>
+      <g transform="translate(62 94)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">LH4</text></g>
+      <g transform="translate(125 6)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">RH1</text></g>
+      <g transform="translate(194 60)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="-8.5" y="-3.2">RH2</text></g>
+      <g transform="translate(106 66)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">RH3</text></g>
+      <g transform="translate(164 94)"><circle class="mountKeepout" r="3.5"/><circle class="mountDrill" r="1.6"/><line class="mountCross" x1="-2.6" y1="0" x2="2.6" y2="0"/><line class="mountCross" x1="0" y1="-2.6" x2="0" y2="2.6"/><text class="mountLabel" x="2.5" y="-3.2">RH4</text></g>
+    </g>
+    <g transform="translate(0 121)">
+      <rect class="cap" x="0" y="0" width="8" height="5"/><text class="tiny" x="10" y="3.5">22.5mm keycap/front clearance</text>
+      <rect class="body" x="55" y="0" width="8" height="5"/><text class="tiny" x="65" y="3.5">15.6mm MX body/frame</text>
+      <rect class="pads" x="105" y="0" width="8" height="5"/><text class="tiny" x="115" y="3.5">16.4 x 12.8mm pad/hole envelope</text>
+      <rect class="back" x="165" y="0" width="8" height="5"/><text class="tiny" x="175" y="3.5">back-side component</text><circle class="mountKeepout" cx="0" cy="12" r="3.5"/><circle class="mountDrill" cx="0" cy="12" r="1.6"/><text class="tiny" x="5" y="13">M3 hole: 3.2mm drill / 7.0mm keepout</text>
+    </g>
+  </g>
+</svg>
